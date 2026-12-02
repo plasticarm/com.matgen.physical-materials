@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "displayName": "Physical Material Generator",
   "description": "Extensible, JSON-driven physically based material generator for URP and HDRP with Material Variants, IOR/F0 calibration, and SSS Diffusion Profiles.",
-  "unity": "2022.3",
+  "unity": "6000.0",
   "keywords": [
     "materials",
     "pbr",
@@ -13,6 +13,7 @@
     "generator"
   ],
   "author": {
-    "name": "Your Studio"
+      "name": "Glen Johnson",
+      "url": "https://cinoptic.com"
   }
 }
