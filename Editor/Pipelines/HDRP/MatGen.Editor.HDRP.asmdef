@@ -1,0 +1,30 @@
+{
+  "name": "MatGen.Editor.HDRP",
+  "rootNamespace": "MatGen.Editor.HDRP",
+  "references": [
+    "MatGen.Editor.Core",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Core.Editor",
+    "Unity.RenderPipelines.HighDefinition.Runtime",
+    "Unity.RenderPipelines.HighDefinition.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "HAS_HDRP"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.render-pipelines.high-definition",
+      "expression": "14.0.0",
+      "define": "HAS_HDRP"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,31 @@
+{
+  "profiles": [
+    {
+      "id": "DP_Skin_Human",
+      "displayName": "DP_Skin_Human",
+      "scatteringDistanceHex": "#FF5B3B",
+      "scatteringDistanceMultiplier": 1.2,
+      "transmissionTintHex": "#FF2E1A",
+      "ior": 1.4,
+      "worldScale": 1.0
+    },
+    {
+      "id": "DP_Foliage_Leaf",
+      "displayName": "DP_Foliage_Leaf",
+      "scatteringDistanceHex": "#78C832",
+      "scatteringDistanceMultiplier": 0.6,
+      "transmissionTintHex": "#8CE038",
+      "ior": 1.45,
+      "worldScale": 1.0
+    },
+    {
+      "id": "DP_Mineral_Marble_Wax",
+      "displayName": "DP_Mineral_Marble_Wax",
+      "scatteringDistanceHex": "#F5E8D6",
+      "scatteringDistanceMultiplier": 1.5,
+      "transmissionTintHex": "#FFDDC2",
+      "ior": 1.486,
+      "worldScale": 1.0
+    }
+  ]
+}

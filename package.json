@@ -1,0 +1,18 @@
+{
+  "name": "com.matgen.physical-materials",
+  "version": "0.1.0",
+  "displayName": "Physical Material Generator",
+  "description": "Extensible, JSON-driven physically based material generator for URP and HDRP with Material Variants, IOR/F0 calibration, and SSS Diffusion Profiles.",
+  "unity": "2022.3",
+  "keywords": [
+    "materials",
+    "pbr",
+    "urp",
+    "hdrp",
+    "variants",
+    "generator"
+  ],
+  "author": {
+    "name": "Your Studio"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "packName": "Core Metals",
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "id": "Base_Metal_Opaque",
+      "displayName": "Base Metal Opaque",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "isBaseTemplate": true,
+      "shaderRole": "Lit",
+      "metallic": 1.0,
+      "roughness": 0.25,
+      "baseColorHex": "#CCCCCC",
+      "description": "Shared parent template for opaque metallic Material Variants."
+    },
+    {
+      "id": "Metal_Steel_Polished",
+      "displayName": "Steel (Polished)",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "parentId": "Base_Metal_Opaque",
+      "shaderRole": "Lit",
+      "baseColorHex": "#95989B",
+      "metallic": 1.0,
+      "roughness": 0.12,
+      "tags": ["Metal", "Ferrous", "Variant"]
+    },
+    {
+      "id": "Metal_Steel_Brushed",
+      "displayName": "Steel (Brushed Anisotropic)",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "parentId": "Base_Metal_Opaque",
+      "shaderRole": "Lit",
+      "baseColorHex": "#8E9195",
+      "metallic": 1.0,
+      "roughness": 0.32,
+      "anisotropy": 0.75,
+      "tags": ["Metal", "Anisotropic"]
+    },
+    {
+      "id": "Metal_Copper_Polished",
+      "displayName": "Copper (Polished)",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "parentId": "Base_Metal_Opaque",
+      "shaderRole": "Lit",
+      "baseColorHex": "#F5B8A0",
+      "metallic": 1.0,
+      "roughness": 0.14,
+      "tags": ["Metal", "NonFerrous", "Variant"]
+    },
+    {
+      "id": "Metal_Gold_24K",
+      "displayName": "Gold (24K Pure)",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "parentId": "Base_Metal_Opaque",
+      "shaderRole": "Lit",
+      "baseColorHex": "#FFE085",
+      "metallic": 1.0,
+      "roughness": 0.10,
+      "tags": ["Metal", "Precious", "Variant"]
+    },
+    {
+      "id": "Metal_Chrome_Mirror",
+      "displayName": "Chrome (Mirror)",
+      "category": "Meshes",
+      "subcategory": "Metals",
+      "parentId": "Base_Metal_Opaque",
+      "shaderRole": "Lit",
+      "baseColorHex": "#DCDFE2",
+      "metallic": 1.0,
+      "roughness": 0.03,
+      "tags": ["Metal", "Mirror", "Variant"]
+    }
+  ]
+}
